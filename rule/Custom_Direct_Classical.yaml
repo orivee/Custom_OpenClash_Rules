@@ -1,7 +1,7 @@
 # Generated from rule/Custom_Direct.list
 # REPO: https://github.com/Aethersailor/Custom_OpenClash_Rules
 # SOURCE: https://github.com/Aethersailor/Custom_OpenClash_Rules/blob/main/rule/Custom_Direct.list
-# TOTAL: 1651
+# TOTAL: 1666
 
 payload:
   - DOMAIN,controlplane.tailscale.com
@@ -167,6 +167,7 @@ payload:
   - DOMAIN-SUFFIX,52muban.com
   - DOMAIN-SUFFIX,52youzai.com
   - DOMAIN-SUFFIX,52ywp.com
+  - DOMAIN-SUFFIX,54684661.com
   - DOMAIN-SUFFIX,55555.ink
   - DOMAIN-SUFFIX,56tvc.com
   - DOMAIN-SUFFIX,580ai.net
@@ -197,6 +198,7 @@ payload:
   - DOMAIN-SUFFIX,88996api.cloud
   - DOMAIN-SUFFIX,8dks.com
   - DOMAIN-SUFFIX,8kc.top
+  - DOMAIN-SUFFIX,8quan.com
   - DOMAIN-SUFFIX,8x14khzwmi.com
   - DOMAIN-SUFFIX,8z8dlsjkn2.com
   - DOMAIN-SUFFIX,900cha.com
@@ -225,6 +227,7 @@ payload:
   - DOMAIN-SUFFIX,adsmart.cc
   - DOMAIN-SUFFIX,afeica.com
   - DOMAIN-SUFFIX,afuns.me
+  - DOMAIN-SUFFIX,agag.pp.ua
   - DOMAIN-SUFFIX,agentkey.app
   - DOMAIN-SUFFIX,agentscope.io
   - DOMAIN-SUFFIX,agi2rjr.cc
@@ -242,6 +245,7 @@ payload:
   - DOMAIN-SUFFIX,aiyohoo.com
   - DOMAIN-SUFFIX,akamaihd.net
   - DOMAIN-SUFFIX,akamaized.net
+  - DOMAIN-SUFFIX,aliziku.com
   - DOMAIN-SUFFIX,allptt.com
   - DOMAIN-SUFFIX,allsaints.top
   - DOMAIN-SUFFIX,alonginwind.eu.org
@@ -622,6 +626,7 @@ payload:
   - DOMAIN-SUFFIX,hanoking.com
   - DOMAIN-SUFFIX,hanqiuming888.com
   - DOMAIN-SUFFIX,hanzhe.site
+  - DOMAIN-SUFFIX,haoappa.com
   - DOMAIN-SUFFIX,haofanhuoban.com
   - DOMAIN-SUFFIX,haojieyun.com
   - DOMAIN-SUFFIX,haoxueche.com
@@ -639,6 +644,7 @@ payload:
   - DOMAIN-SUFFIX,hezuvip.com
   - DOMAIN-SUFFIX,hf-mirror.com
   - DOMAIN-SUFFIX,hfhs8x.info
+  - DOMAIN-SUFFIX,hgjjgl.com
   - DOMAIN-SUFFIX,hhtvc.com
   - DOMAIN-SUFFIX,hi3d.ai
   - DOMAIN-SUFFIX,higgsweb.com
@@ -653,6 +659,7 @@ payload:
   - DOMAIN-SUFFIX,hnzjyw.com
   - DOMAIN-SUFFIX,ho9.cc
   - DOMAIN-SUFFIX,hoaihe.store
+  - DOMAIN-SUFFIX,hongren.co
   - DOMAIN-SUFFIX,hongxingdl.com
   - DOMAIN-SUFFIX,hongxingdl.love
   - DOMAIN-SUFFIX,hongyanyanbaihuo.online
@@ -755,6 +762,7 @@ payload:
   - DOMAIN-SUFFIX,jieyoutsg.com
   - DOMAIN-SUFFIX,jieyunwangluokeji.com
   - DOMAIN-SUFFIX,jiliuwang.net
+  - DOMAIN-SUFFIX,jinbizhihui.com
   - DOMAIN-SUFFIX,jingheiot.com
   - DOMAIN-SUFFIX,jingxi-wl.com
   - DOMAIN-SUFFIX,jinsan168.com
@@ -893,6 +901,7 @@ payload:
   - DOMAIN-SUFFIX,mifon.com
   - DOMAIN-SUFFIX,mifosy.com
   - DOMAIN-SUFFIX,mikus.ink
+  - DOMAIN-SUFFIX,mimipow.com
   - DOMAIN-SUFFIX,minekuai.com
   - DOMAIN-SUFFIX,minor-api-os.hoyoverse.com
   - DOMAIN-SUFFIX,miraiemby.com
@@ -1025,6 +1034,7 @@ payload:
   - DOMAIN-SUFFIX,qianuni.com
   - DOMAIN-SUFFIX,qianxuecloud.com
   - DOMAIN-SUFFIX,qianxueyunke.com
+  - DOMAIN-SUFFIX,qianyuanshutou.com
   - DOMAIN-SUFFIX,qiaoqiaoyun.com
   - DOMAIN-SUFFIX,qiaoxuesi.com
   - DOMAIN-SUFFIX,qingjiansoft.com
@@ -1051,6 +1061,7 @@ payload:
   - DOMAIN-SUFFIX,registry.dockermirror.com
   - DOMAIN-SUFFIX,remo.video
   - DOMAIN-SUFFIX,rewards.bing.com
+  - DOMAIN-SUFFIX,rjche.com
   - DOMAIN-SUFFIX,rkgamingstore.com
   - DOMAIN-SUFFIX,ro1029mango.com
   - DOMAIN-SUFFIX,rockchips.net
@@ -1212,6 +1223,7 @@ payload:
   - DOMAIN-SUFFIX,tulipsport.com
   - DOMAIN-SUFFIX,tumukaoyan.com
   - DOMAIN-SUFFIX,tuxing.art
+  - DOMAIN-SUFFIX,tvlumi.com
   - DOMAIN-SUFFIX,tvustream.com
   - DOMAIN-SUFFIX,twinkstar.com
   - DOMAIN-SUFFIX,twtapp.com
@@ -1248,6 +1260,7 @@ payload:
   - DOMAIN-SUFFIX,vlan5.com
   - DOMAIN-SUFFIX,volcanomob.com
   - DOMAIN-SUFFIX,vpsjyz.com
+  - DOMAIN-SUFFIX,vr001.net
   - DOMAIN-SUFFIX,vryfh.top
   - DOMAIN-SUFFIX,vsoul.top
   - DOMAIN-SUFFIX,vtools.online
@@ -1341,6 +1354,7 @@ payload:
   - DOMAIN-SUFFIX,xn--estr6ge7tok1a.com
   - DOMAIN-SUFFIX,xn--id-ov2cb7n32b01yl6auun2bpzk4p2dgip.com
   - DOMAIN-SUFFIX,xn--mmz.cc
+  - DOMAIN-SUFFIX,xn--nsr30b.cc
   - DOMAIN-SUFFIX,xn--vhqr42drhf5k7b.com
   - DOMAIN-SUFFIX,xn--zfru1ggxt.fun
   - DOMAIN-SUFFIX,xopenbeta.com
@@ -1401,6 +1415,7 @@ payload:
   - DOMAIN-SUFFIX,yunzuoye.net
   - DOMAIN-SUFFIX,yx007.com
   - DOMAIN-SUFFIX,yydsys.de
+  - DOMAIN-SUFFIX,yylit.com
   - DOMAIN-SUFFIX,yyshub.top
   - DOMAIN-SUFFIX,yyxdmn.com
   - DOMAIN-SUFFIX,yzcsoft.com
